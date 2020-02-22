@@ -8,6 +8,6 @@ Some things to note:
 * `What is the logical process behind this project query structure? <https://github.com/kamakazikamikaze/wotplayertrackerv2/wiki/Server-Structure>`_
 * `What is the logical design behind the database schema? <https://github.com/kamakazikamikaze/wotplayertrackerv2/wiki/Database-Structure>`_
 * `How do you guarantee "accuracy" of data pulled and compared? <https://github.com/kamakazikamikaze/wotplayertrackerv2/wiki/Maintaining-Accuracy>`_
-* Why don't you run this to collect every hour?
+* `Why don't you run this to collect every hour? <https://github.com/kamakazikamikaze/wotplayertrackerv2/wiki/Frequency-of-Polling>`_
 * How do you determine "inactive" versus "active" players?
 * Can you show me data from a certain point in time?
