@@ -10,4 +10,4 @@ Some things to note:
 * `How do you guarantee "accuracy" of data pulled and compared? <https://github.com/kamakazikamikaze/wotplayertrackerv2/wiki/Maintaining-Accuracy>`_
 * `Why don't you run this to collect every hour? <https://github.com/kamakazikamikaze/wotplayertrackerv2/wiki/Frequency-of-Polling>`_
 * `How do you determine "inactive" versus "active" players? <https://github.com/kamakazikamikaze/wotplayertrackerv2/wiki/Active-vs-Inactive>`_
-* Can you show me data from a certain point in time?
+* `Can you show me data from a certain point in time? <https://github.com/kamakazikamikaze/wotplayertrackerv2/wiki/Historical-Data>`_
