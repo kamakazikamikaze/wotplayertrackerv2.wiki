@@ -4,7 +4,7 @@ Hi there! Since I know this project is bound to get a range of questions, I'm go
 
 Some things to note:
 
-* What is the logical process behind this project query structure?
+* [What is the logical process behind this project query structure?](https://github.com/kamakazikamikaze/wotplayertrackerv2/wiki/Server-Structure)
 * What is the logical design behind the database schema?
 * How do you guarantee "accuracy" of data pulled and compared?
 * Why don't you run this to collect every hour?
