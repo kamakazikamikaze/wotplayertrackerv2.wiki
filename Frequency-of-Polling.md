@@ -3,10 +3,10 @@ Why Don't You Run This Hourly?
 
 Many players would like to see hour-by-hour data of who has been online. While I would love to offer this, it really boils down to the following:
 
-#. Cost of operation
-#. Monitoring servers
-#. Handling long-term storage of data
-#. Public access to data and interest over time
+1. Cost of operation
+2. Monitoring servers
+3. Handling long-term storage of data
+4. Public access to data and interest over time
 
 I originally offered a live, public version of the project where others could access and interact with the data. It lasted a few months before people stopped donating and I had to pay out of pocket. In the final month, only one person other than myself actually checked it daily for statistics. I had to shut it down.
 
